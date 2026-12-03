@@ -1,0 +1,155 @@
+# ---------- Kompilierte Dateien ----------
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+replay_pid*
+
+# Wrapper-JARs NICHT ignorieren (werden für mvnw / gradlew gebraucht)
+!.mvn/wrapper/maven-wrapper.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# ---------- Build-Ordner ----------
+target/
+build/
+out/
+bin/
+dist/
+classes/
+
+# ---------- Maven ----------
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.properties.bak
+
+# ---------- Gradle ----------
+.gradle/
+.gradletasknamecache
+!gradle-wrapper.properties
+local.properties
+
+# ---------- IntelliJ IDEA ----------
+.idea/
+*.iml
+*.ipr
+*.iws
+.idea_modules/
+atlassian-ide-plugin.xml
+cmake-build-*/
+
+# ---------- Eclipse ----------
+.project
+.classpath
+.settings/
+.metadata/
+.factorypath
+.apt_generated/
+.apt_generated_test/
+.recommenders/
+.externalToolBuilders/
+*.launch
+.loadpath
+
+# ---------- NetBeans ----------
+nbproject/private/
+nbbuild/
+nbdist/
+.nb-gradle/
+
+# ---------- VS Code ----------
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# ---------- JavaFX ----------
+# Lokal heruntergeladenes JavaFX-SDK / jmods (kommt über Maven, nicht ins Repo)
+javafx-sdk-*/
+javafx-jmods-*/
+openjfx-*/
+# Ausgabe von jlink / jpackage (javafx-maven-plugin, Gradle-Plugin)
+image/
+jlink-image/
+jpackage/
+installer/
+*.dmg
+*.pkg
+*.msi
+*.exe
+*.deb
+*.rpm
+# Native Bibliotheken aus dem SDK
+*.dll
+*.dylib
+*.so
+# Gluon / GraalVM Native Image
+.gluon/
+*.native-image/
+
+# ---------- Scene Builder ----------
+*.fxml.bak
+*.fxml~
+.scenebuilder/
+SceneBuilder*.log
+
+# ---------- Logs & temporäre Dateien ----------
+*.log
+logs/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+*.orig
+
+# ---------- Lokale Datenbanken / Laufzeitdaten ----------
+*.db
+*.sqlite
+*.sqlite3
+*.h2.db
+*.mv.db
+*.trace.db
+
+# ---------- Secrets / lokale Konfiguration ----------
+.env
+.env.*
+*.local.properties
+secrets.properties
+
+# ---------- Office-Sperrdateien (z. B. offene Excel-Datei) ----------
+~$*
+.~lock.*#
+
+# ---------- macOS ----------
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+.fseventsd
+
+# ---------- Windows ----------
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ---------- Linux ----------
+.directory
+.Trash-*
+.nfs*
