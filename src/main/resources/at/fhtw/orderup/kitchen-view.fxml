@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane prefHeight="500.0" prefWidth="820.0"
+            xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="at.fhtw.orderup.kitchen.KitchenController">
+    <padding>
+        <Insets bottom="12.0" left="12.0" right="12.0" top="12.0"/>
+    </padding>
+    <center>
+        <HBox spacing="12.0">
+            <VBox spacing="6.0" HBox.hgrow="ALWAYS">
+                <Label text="Neu"/>
+                <ListView fx:id="newListView" VBox.vgrow="ALWAYS"/>
+                <Button text="Zubereiten" onAction="#startItem" maxWidth="Infinity"/>
+            </VBox>
+            <VBox spacing="6.0" HBox.hgrow="ALWAYS">
+                <Label text="In Zubereitung"/>
+                <ListView fx:id="inProgressListView" VBox.vgrow="ALWAYS"/>
+                <Button text="Fertig" onAction="#finishItem" maxWidth="Infinity"/>
+            </VBox>
+            <VBox spacing="6.0" HBox.hgrow="ALWAYS">
+                <Label text="Fertig"/>
+                <ListView fx:id="readyListView" VBox.vgrow="ALWAYS"/>
+            </VBox>
+        </HBox>
+    </center>
+    <bottom>
+        <Label fx:id="statusLabel" text="Verbinde ...">
+            <BorderPane.margin>
+                <Insets top="8.0"/>
+            </BorderPane.margin>
+        </Label>
+    </bottom>
+</BorderPane>
